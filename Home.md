@@ -1,0 +1,3 @@
+## Integrations
+
+- [[HomeAssistant|home-assistant]]
