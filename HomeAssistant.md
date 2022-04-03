@@ -7,6 +7,7 @@ setup as described in: https://github.com/danielwippermann/resol-vbus/tree/maste
 
 Home assistant configuration.yaml settings to add:
 
+```
 rest:
 
     resource: http://127.0.0.1:3333/api/v1/live-data
@@ -61,6 +62,7 @@ rest:
         json_attributes:
             "name"
             "rawValue"
+```
 
 go to Home Assistant, configuration, server management --> Check configuration.
 
