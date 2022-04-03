@@ -1,3 +1,3 @@
 ## Integrations
 
-- [HomeAssistant](../HomeAssistant)
+- [HomeAssistant](./HomeAssistant)
