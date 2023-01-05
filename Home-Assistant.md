@@ -1,4 +1,9 @@
-## HomeAssistant integration
+# Home Assistant integration
+## Semi-automated way
+
+Resol KM2, DL2, DL3, VBus/LAN, VBus/USB check this out: https://github.com/dm82m/hass-Deltasol-KM2
+
+## Manual way
 
 > Provided by @TheBazeman
 
